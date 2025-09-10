@@ -1,0 +1,30 @@
+
+    body {
+      background: linear-gradient(135deg, #ff5722, #ff9800);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .login-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+      padding: 2rem;
+      width: 400px;
+      max-width: 90%;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+    .login-card h2 {
+      color: #ff5722;
+      font-weight: bold;
+    }
+    .btn-warning {
+      background-color: #ff5722;
+      border: none;
+    }
+    .btn-warning:hover {
+      background-color: #e64a19;
+    }
+
